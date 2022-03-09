@@ -1,7 +1,4 @@
-# Java client for the BioSIM Web API
 by Mathieu Fortin, Jean-François Lavoie and Rémi Saint-Amant, Canadian Forest Service
-
-[TOC]
 
 ## Introduction
 
