@@ -45,7 +45,7 @@ In the following example, the method getClimaticAnnual implements the BioSimClie
 	}
 ~~~
 
-In this particular case, the method uses the "Climatic_Annual" model to process the meteorological time series for the location specified in the method signature. The time span is hardcoded (e.g. from 2000 to 2010), but it could be added to the signature. Moreover, the BioSimPlot interface could be implemented and passed directly to the method instead of having three double signature.
+In this particular case, the method uses the "Climatic_Annual" model to process the meteorological time series for the location specified in the method signature. The complete list of models is available [here](https://sourceforge.net/p/mrnfforesttools/biosimclient/wiki/BioSIM-R/#list-of-available-models). The time span is hardcoded (e.g. from 2000 to 2010), but it could be added to the signature. Moreover, the BioSimPlot interface could be implemented and passed directly to the method instead of having three double signature.
 
 ## Java documentation
 
