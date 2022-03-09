@@ -6,7 +6,7 @@ by Mathieu Fortin, Jean-François Lavoie and Rémi Saint-Amant, Canadian Forest 
 * [BioSIM-Java](https://github.com/RNCan/BioSimClient_CSharp/wiki/Java-Client-for-BioSIM-Web-API/): a Java client for the Web API
 * [BioSIM-C#](https://sourceforge.net/p/mrnfforesttools/biosimclient/wiki/BioSIM-C#/): a C# client for the Web API
 
-The Web API documentation can be found [here](https://sourceforge.net/p/mrnfforesttools/biosimclient/wiki/BioSIM%20Web%20API%20Documentation/). It including examples of HTTP requests.
+The Web API documentation can be found [here](https://github.com/RNCan/BioSimClient_CSharp/wiki/BioSIM-Web-API-Documentation). It including examples of HTTP requests.
 
 The C# documentation of the biosimclient library is available [here](https://mrnfforesttools.sourceforge.io/biosimclient/csharpdoc/).
 
