@@ -1,5 +1,3 @@
-## Clients for the BioSIM Web API
-
 BioSIM is a weather generator initially designed to support the planning of pest management activities. It has been in continuous development since the mid 1990. It was initially a stand alone application. Recently, it has been implemented as a Web API. This wiki provides the information on three different clients that can connect to the BioSIM Web API:
 
 * [BioSIM-R](https://sourceforge.net/p/mrnfforesttools/biosimclient/wiki/BioSIM-R/): a client in the R language (the front-end is in R but the back-end is actually the Java client);
