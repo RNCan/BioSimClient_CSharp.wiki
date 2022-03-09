@@ -49,5 +49,5 @@ In this particular case, the method uses the "Climatic_Annual" model to process 
 
 ## Java documentation
 
-The Java documentation of the biosimclient library is available [https://mrnfforesttools.sourceforge.io/biosimclient/javadoc/](here).
+The Java documentation of the biosimclient library is available [here](https://mrnfforesttools.sourceforge.io/biosimclient/javadoc/).
 
