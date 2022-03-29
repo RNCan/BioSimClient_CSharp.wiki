@@ -491,7 +491,7 @@ A character string formatted as a comma-separated file. Lines are identified by 
 
 ##### Sample Call
 
-    /BioSimWeather?lat=50&long=-70&from=1971&to=1991&model=DegreeDay_Annual+GrowingSeason
+    /BioSimWeather?lat=50%2051&long=-70%20-71&from=1971&to=1991&model=DegreeDay_Annual+GrowingSeason
     
 which returns:
 
@@ -502,7 +502,7 @@ Rep,Year,DD,DataType
 0,1972,1732.35,Real_Data
 0,1973,2074.5,Real_Data
 0,1974,1679.8,Real_Data
-0,1975,2142.15,Real_Data
+0,1975,2126.45,Real_Data
 0,1976,1935.9,Real_Data
 0,1977,1843.7,Real_Data
 0,1978,1863.7,Real_Data
@@ -519,6 +519,28 @@ Rep,Year,DD,DataType
 0,1989,2136.6,Real_Data
 0,1990,2055.8,Real_Data
 0,1991,2042.4,Real_Data
+Rep,Year,DD,DataType
+0,1971,1696.55,Real_Data
+0,1972,1495.75,Real_Data
+0,1973,1855.8,Real_Data
+0,1974,1519,Real_Data
+0,1975,1827.85,Real_Data
+0,1976,1723.4,Real_Data
+0,1977,1622.45,Real_Data
+0,1978,1583.65,Real_Data
+0,1979,1748.6,Real_Data
+0,1980,1602.95,Real_Data
+0,1981,1725.7,Real_Data
+0,1982,1620.35,Real_Data
+0,1983,1712.45,Real_Data
+0,1984,1713.55,Real_Data
+0,1985,1620.55,Real_Data
+0,1986,1547.9,Real_Data
+0,1987,1805.8,Real_Data
+0,1988,1777.4,Real_Data
+0,1989,1914.4,Real_Data
+0,1990,1786.65,Real_Data
+0,1991,1770.1,Real_Data
 GrowingSeason
 Rep,Year,Begin,End,Length,DataType
 0,1971,719675,719790,116,Real_Data
@@ -542,4 +564,28 @@ Rep,Year,Begin,End,Length,DataType
 0,1989,726222,726368,147,Real_Data
 0,1990,726618,726740,123,Real_Data
 0,1991,726972,727102,131,Real_Data
+Rep,Year,Begin,End,Length,DataType
+0,1971,719684,719790,107,Real_Data
+0,1972,720055,720143,89,Real_Data
+0,1973,720394,720518,125,Real_Data
+0,1974,720774,720867,94,Real_Data
+0,1975,721126,721253,128,Real_Data
+0,1976,721508,721617,110,Real_Data
+0,1977,721869,721980,112,Real_Data
+0,1978,722251,722342,92,Real_Data
+0,1979,722595,722709,115,Real_Data
+0,1980,722978,723070,93,Real_Data
+0,1981,723328,723437,110,Real_Data
+0,1982,723689,723823,135,Real_Data
+0,1983,724066,724165,100,Real_Data
+0,1984,724425,724544,120,Real_Data
+0,1985,724799,724923,125,Real_Data
+0,1986,725164,725274,111,Real_Data
+0,1987,725511,725632,122,Real_Data
+0,1988,725883,726011,129,Real_Data
+0,1989,726234,726376,143,Real_Data
+0,1990,726618,726745,128,Real_Data
+0,1991,726972,727102,131,Real_Data
 ~~~
+
+A line starting with "Rep,Year,..." indicates a new coordinate. For instance, under "DegreeDay_Annual" there are two headers "Rep,Year,...". The results associated with the first coordinate (50°N, 70°W) are shown under the first header, whereas the results of the second coordinate (51°N, 71°W) are shown under the second header.   
