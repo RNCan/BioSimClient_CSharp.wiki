@@ -2,7 +2,7 @@ by Mathieu Fortin, Jean-François Lavoie and Rémi Saint-Amant, Canadian Forest 
 
 ## Host
 
-The BioSIM Web API is hosted at http://repicea.dynu.net/biosim . Coordinates must be separated by the token %20 if there are many of them. An example is given in the main route http://repicea.dynu.net/biosim/BioSimWeather .
+The BioSIM Web API is hosted at http://repicea.dynu.net/biosim/ . Coordinates must be separated by the token %20 if there are many of them. An example is given in the main route /BioSimWeather.
 
 ## API for Normals
 
