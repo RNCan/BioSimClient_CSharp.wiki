@@ -6,6 +6,10 @@ This library is related to the [BioSIM](https://cfs.nrcan.gc.ca/projects/133) ap
 
 Copyright (C) 2020-2022 Her Majesty the Queen in right of Canada Authors: Mathieu Fortin and Jean-Francois Lavoie (Canadian Wood Fibre Centre, Canadian Forest Service)
 
+## Reference
+
+Fortin, M., J.-F. Lavoie, J. Régnière and R. Saint-Amant. 2022. A Web API for weather generation and pest development simulation in North America. Environmental Modelling & Software 157: 105476 doi: [10.1016/j.envsoft.2022.105476](https://doi.org/10.1016/j.envsoft.2022.105476) (Open Access)
+
 ## License 
 
 The biosimclient library is licensed under the GNU Lesser Public General License 3.0:
