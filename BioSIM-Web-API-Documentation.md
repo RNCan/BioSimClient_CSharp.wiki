@@ -6,7 +6,7 @@ The BioSIM Web API is hosted at http://repicea.dynu.net/biosim/ . The different 
 
 **Important:** Coordinates must be separated by the token %20 if there are many of them. An example is given in the main route /BioSimWeather. 
 
-## API for Normals
+## Route for Normals
 
 Provide the normals for different periods.
 
@@ -85,7 +85,7 @@ Month,TMIN_MN,TMAX_MN,TMNMX_R,DEL_STD,EPS_STD,TACF_A1,TACF_A2,TACF_B1,TACF_B2,PR
 12,  -19.1,   -8.8, 0.7361, 8.4093, 6.7678, 0.8191,-0.1591, 0.6957,-0.1211,   69.2,  0.454, -999.0, -999.0, -999.0, -999.0, -999.0
 ~~~
 
-## API for Model List
+## Route for Model List
 
 Return the list of models avaiable on the server.
 
@@ -196,7 +196,7 @@ WhitePineWeevil
 Yellowheaded_Spruce_Sawfly
 ~~~
 
-## API for Model Help
+## Route for Model Help
 
 Provide information about a particular model.
 
@@ -259,7 +259,7 @@ Credit:
 
 ~~~
 
-## API for Model Default Parameters
+## Route for Model Default Parameters
 
 Provide the default parameters of a particular model.
 
@@ -298,7 +298,7 @@ which returns:
 Method:0*LowerThreshold:0*UpperThreshold:999*Cutoff:0*FirstDate:01/01*LastDate:12/31*SummationType:1*DDSummation:0
 ~~~
 
-## API for Model Output (Deprecated)
+## Route for Model Output (Deprecated)
 
 Generate the weather for a particular time interval and apply a model on the generated climate. 
 
@@ -413,7 +413,7 @@ Rep,Year,DD,DataType
 0,1991,2042.4,Real_Data
 ~~~
 
-## API for BioSIM weather generation and model analysis (main route)
+## Route for BioSIM weather generation and model analysis (main route)
 
 Generate the weather for a particular time interval and apply one or several models on the generated climate.
 
