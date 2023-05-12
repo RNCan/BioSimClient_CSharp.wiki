@@ -2,7 +2,9 @@ by Mathieu Fortin, Jean-François Lavoie and Rémi Saint-Amant, Canadian Forest 
 
 ## Host
 
-The BioSIM Web API is hosted at http://repicea.dynu.net/biosim/ . Coordinates must be separated by the token %20 if there are many of them. An example is given in the main route /BioSimWeather.
+The BioSIM Web API is hosted at http://repicea.dynu.net/biosim/ . The different routes of the API are described below. 
+
+**Important:** Coordinates must be separated by the token %20 if there are many of them. An example is given in the main route /BioSimWeather. 
 
 ## API for Normals
 
@@ -298,7 +300,10 @@ Method:0*LowerThreshold:0*UpperThreshold:999*Cutoff:0*FirstDate:01/01*LastDate:1
 
 ## API for Model Output (Deprecated)
 
-Generate the weather for a particular time interval and apply a model on the generated climate.
+Generate the weather for a particular time interval and apply a model on the generated climate. 
+
+Important: This route is deprecated. Use the [BioSimWeather](https://github.com/RNCan/BioSimClient_CSharp/wiki/BioSIM-Web-API-Documentation#api-for-biosim-weather-generation-and-model-analysis-main-route) route instead.
+
 
 ##### URL
 
