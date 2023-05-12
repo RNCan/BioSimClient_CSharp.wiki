@@ -302,7 +302,7 @@ Method:0*LowerThreshold:0*UpperThreshold:999*Cutoff:0*FirstDate:01/01*LastDate:1
 
 Generate the weather for a particular time interval and apply a model on the generated climate. 
 
-**Important:** This route is deprecated. Use the [BioSimWeather](https://github.com/RNCan/BioSimClient_CSharp/wiki/BioSIM-Web-API-Documentation#api-for-biosim-weather-generation-and-model-analysis-main-route) route instead.
+**Important:** This route is deprecated. Use the [BioSimWeather](https://github.com/RNCan/BioSimClient_CSharp/wiki/BioSIM-Web-API-Documentation#route-for-biosim-weather-generation-and-model-analysis-main-route) route instead.
 
 
 ##### URL
