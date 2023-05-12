@@ -214,7 +214,7 @@ Provide information about a particular model.
 
     model=[alphanumeric]
     
-A model name. One of the character strings returned by the [API for Model List](https://sourceforge.net/p/mrnfforesttools/biosimclient/wiki/BioSIM%20Web%20API%20Documentation/#api-for-model-list).
+A model name. One of the character strings returned by the [API for Model List](https://github.com/RNCan/BioSimClient_CSharp/wiki/BioSIM-Web-API-Documentation#api-for-model-list).
 
 
 ##### Success Response
@@ -277,7 +277,7 @@ Provide the default parameters of a particular model.
 
     model=[alphanumeric]
     
-A model name. One of the character strings returned by the [API for Model List](https://sourceforge.net/p/mrnfforesttools/biosimclient/wiki/BioSIM%20Web%20API%20Documentation/#api-for-model-list).
+A model name. One of the character strings returned by the [API for Model List](https://github.com/RNCan/BioSimClient_CSharp/wiki/BioSIM-Web-API-Documentation#api-for-model-list).
 
 
 ##### Success Response
@@ -302,7 +302,7 @@ Method:0*LowerThreshold:0*UpperThreshold:999*Cutoff:0*FirstDate:01/01*LastDate:1
 
 Generate the weather for a particular time interval and apply a model on the generated climate. 
 
-Important: This route is deprecated. Use the [BioSimWeather](https://github.com/RNCan/BioSimClient_CSharp/wiki/BioSIM-Web-API-Documentation#api-for-biosim-weather-generation-and-model-analysis-main-route) route instead.
+**Important:** This route is deprecated. Use the [BioSimWeather](https://github.com/RNCan/BioSimClient_CSharp/wiki/BioSIM-Web-API-Documentation#api-for-biosim-weather-generation-and-model-analysis-main-route) route instead.
 
 
 ##### URL
@@ -335,7 +335,7 @@ The initial year for the weather generation (e.g. 1991).
 
     model=[alphanumeric]
     
-A model name. One of the character strings returned by the [API for Model List](https://sourceforge.net/p/mrnfforesttools/biosimclient/wiki/BioSIM%20Web%20API%20Documentation/#api-for-model-list).
+A model name. One of the character strings returned by the [API for Model List](https://github.com/RNCan/BioSimClient_CSharp/wiki/BioSIM-Web-API-Documentation#api-for-model-list).
 
 **Optional:**
 
@@ -353,7 +353,7 @@ Either FromObservation or FromNormals. The default value is FromObservation unti
 
     Parameters=[alphanumeric]
     
- A series of parameters specific to the model. The default parameters can be obtained through the [API for Model Default Parameters](https://sourceforge.net/p/mrnfforesttools/biosimclient/wiki/BioSIM%20Web%20API%20Documentation/#api-for-model-default-parameters).
+ A series of parameters specific to the model. The default parameters can be obtained through the [API for Model Default Parameters](https://github.com/RNCan/BioSimClient_CSharp/wiki/BioSIM-Web-API-Documentation#api-for-model-list).
  
     nb_nearest_neighbor=[integer]
     
@@ -447,7 +447,7 @@ The initial year for the weather generation (e.g. 1991).
 
     model=[alphanumeric]
     
-One or several model names within the list returned by the [API for Model List](https://sourceforge.net/p/mrnfforesttools/biosimclient/wiki/BioSIM%20Web%20API%20Documentation/#api-for-model-list).
+One or several model names within the list returned by the [API for Model List](https://github.com/RNCan/BioSimClient_CSharp/wiki/BioSIM-Web-API-Documentation#api-for-model-list).
 
 **Optional:**
 
@@ -465,7 +465,7 @@ Either FromObservation or FromNormals. The default value is FromObservation unti
 
     Parameters=[alphanumeric]
     
- A series of parameters specific to the model. The default parameters can be obtained through the [API for Model Default Parameters](https://sourceforge.net/p/mrnfforesttools/biosimclient/wiki/BioSIM%20Web%20API%20Documentation/#api-for-model-default-parameters).
+ A series of parameters specific to the model. The default parameters can be obtained through the [API for Model Default Parameters](https://github.com/RNCan/BioSimClient_CSharp/wiki/BioSIM-Web-API-Documentation#api-for-model-list).
  
     nb_nearest_neighbor=[integer]
     
