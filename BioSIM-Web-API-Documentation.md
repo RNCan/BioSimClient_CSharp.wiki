@@ -353,7 +353,7 @@ Either FromObservation or FromNormals. The default value is FromObservation unti
 
     Parameters=[alphanumeric]
     
- A series of parameters specific to the model. The default parameters can be obtained through the [API for Model Default Parameters](https://github.com/RNCan/BioSimClient_CSharp/wiki/BioSIM-Web-API-Documentation#api-for-model-list).
+ A series of parameters specific to the model. The default parameters can be obtained through the [API for Model Default Parameters](https://github.com/RNCan/BioSimClient_CSharp/wiki/BioSIM-Web-API-Documentation#api-for-model-default-parameters).
  
     nb_nearest_neighbor=[integer]
     
@@ -465,7 +465,7 @@ Either FromObservation or FromNormals. The default value is FromObservation unti
 
     Parameters=[alphanumeric]
     
- A series of parameters specific to the model. The default parameters can be obtained through the [API for Model Default Parameters](https://github.com/RNCan/BioSimClient_CSharp/wiki/BioSIM-Web-API-Documentation#api-for-model-list).
+ A series of parameters specific to the model. The default parameters can be obtained through the [API for Model Default Parameters](https://github.com/RNCan/BioSimClient_CSharp/wiki/BioSIM-Web-API-Documentation#api-for-model-default-parameters).
  
     nb_nearest_neighbor=[integer]
     
