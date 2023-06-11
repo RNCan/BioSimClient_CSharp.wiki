@@ -12,5 +12,6 @@ In addition to these clients, the Web API documentation can be found [here](http
 
 # News
 
-2023-06-11
-> Version 1.0.7 of the Web API has been deployed. 
+| Date |          |
+|--------| ---------|
+|2023-06-11 | Version 1.0.7 of the Web API has been deployed. |
