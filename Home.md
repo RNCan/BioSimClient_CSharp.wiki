@@ -12,6 +12,8 @@ In addition to these clients, the Web API documentation can be found [here](http
 
 # News
 
+We recommend that you bookmark this page so that you get the latest information on the Web API.  
+
 | Date |          |
 |--------| ---------|
 |2023-06-11 | Version 1.0.7 of the Web API has been deployed. <ul><li>Observed normals for the 1991-2020 period are now available.</li><li>Time stamp of latest daily observations is available at [http://repicea.dynu.net/biosim/BioSimStatus](http://repicea.dynu.net/biosim/BioSimStatus).</li></ul>|
