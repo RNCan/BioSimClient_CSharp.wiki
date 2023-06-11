@@ -10,4 +10,8 @@ by Mathieu Fortin, Jean-François Lavoie and Rémi Saint-Amant, Canadian Forest 
 
 In addition to these clients, the Web API documentation can be found [here](https://github.com/RNCan/BioSimClient_CSharp/wiki/BioSIM-Web-API-Documentation). It includes examples of HTTP requests.
 
+# News
 
+2023-06-11
+
+Version 1.0.7 of the Web API has been deployed. 
