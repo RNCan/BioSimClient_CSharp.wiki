@@ -22,7 +22,7 @@ Please use this reference, if you use the Web API in your projects.
 
 # News
 
-We recommend that you bookmark this page so that you get the latest information on the Web API.  
+**We recommend that you bookmark this page so that you get the latest information on the Web API**. Among others, we will let you know if the API is scheduled for maintenance or if the API is offline for some reason.
 
 | Date |          |
 |--------| ---------|
