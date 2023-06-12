@@ -2,6 +2,8 @@
 
 by Mathieu Fortin, Jean-François Lavoie and Rémi Saint-Amant, Canadian Forest Service
 
+## Introduction
+
 [BioSIM](https://cfs.nrcan.gc.ca/projects/133) is a weather generator initially designed to support the planning of pest management activities. It has been in continuous development since the mid 1990. It was initially implemented as a stand alone application. In 2020, it was deployed as a Web API. This wiki provides the information on three different clients that can connect to the BioSIM Web API:
 
 * [BioSIM-R](https://github.com/RNCan/BioSimClient_R/wiki): a client in the R language (the front-end is in R but the back-end is actually the Java client);
@@ -9,6 +11,14 @@ by Mathieu Fortin, Jean-François Lavoie and Rémi Saint-Amant, Canadian Forest 
 * [BioSIM-C#](https://github.com/RNCan/BioSimClient_CSharp/wiki/C%23-client-for-BioSIM-Web-API): a C# client for the Web API
 
 In addition to these clients, the Web API documentation can be found [here](https://github.com/RNCan/BioSimClient_CSharp/wiki/BioSIM-Web-API-Documentation). It includes examples of HTTP requests.
+
+## How it works and reference
+
+The Web API is largely described in the following scientific article: 
+
+Fortin, M., J.-F. Lavoie, J. Régnière and R. Saint-Amant. 2022. A Web API for weather generation and pest development simulation in North America. Environmental Modelling & Software 157: 105476 doi: [10.1016/j.envsoft.2022.105476](https://doi.org/10.1016/j.envsoft.2022.105476) (Open Access)
+
+Please use this reference, if you use the Web API in your projects.
 
 # News
 
