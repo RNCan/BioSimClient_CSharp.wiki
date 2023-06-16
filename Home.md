@@ -26,4 +26,5 @@ Please use this reference, if you use the Web API in your projects.
 
 | Date |          |
 |--------| ---------|
+|2023-06-15 | R client version up to 1.0.3 does not properly handle the message from the server. It is displayed after each call to a function in R. This bug has been fixed in version 1.0.4. You can just update your R client following the instruction at [https://github.com/RNCan/BioSimClient_R/wiki#how-to-install-the-biosim-package-in-r](https://github.com/RNCan/BioSimClient_R/wiki#how-to-install-the-biosim-package-in-r)|
 |2023-06-11 | Version 1.0.7 of the Web API has been deployed. <ul><li>Observed normals for the 1991-2020 period are now available.</li><li>Time stamp of latest daily observations is available at [http://repicea.dynu.net/biosim/BioSimStatus](http://repicea.dynu.net/biosim/BioSimStatus).</li></ul>|
