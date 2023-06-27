@@ -20,7 +20,7 @@ Fortin, M., J.-F. Lavoie, J. Régnière and R. Saint-Amant. 2022. A Web API for 
 
 Please use this reference, if you use the Web API in your projects.
 
-### Studies that relied on BioSIM Web API
+### Some studies that relied on BioSIM Web API
 
 * Bentz, B.J., D.R. Cluck, B.M. Bulaon, and S.L. Smith. 2023. Western pine beetle voltinism in a changing California climate. Agricultural and Forest Entomology. doi: [10.1111/afe.12586](https://doi.org/10.1111/afe.12586) 
 * Chagnon, C., G. Moreau, L. D'Orangeville, J. Caspersen, J.-P. Labrecque-Foy, and A. Achim. 2023. Strong latitudinal gradient in temperature-growth coupling near the treeline of the Canadian subartic forest. Frontiers in Forests and Global Change 6. doi: [10.3389/ffgc.2023.1181653](https://doi.org/10.3389/ffgc.2023.1181653)
