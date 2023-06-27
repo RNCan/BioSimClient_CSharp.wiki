@@ -1,4 +1,4 @@
-# The BioSIM Web API and its clients
+# BioSIM Web API and its clients
 
 by Mathieu Fortin, Jean-François Lavoie and Rémi Saint-Amant, Canadian Forest Service
 
