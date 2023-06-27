@@ -20,6 +20,12 @@ Fortin, M., J.-F. Lavoie, J. Régnière and R. Saint-Amant. 2022. A Web API for 
 
 Please use this reference, if you use the Web API in your projects.
 
+## Studies that used BioSIM Web API
+
+* Bentz, B.J., D.R. Cluck, B.M. Bulaon, and S.L. Smith. 2023. Western pine beetle voltinism in a changing California climate. Agricultural and Forest Entomology. doi: [10.1111/afe.12586](https://doi.org/10.1111/afe.12586) 
+* Chagnon, C., G. Moreau, L. D'Orangeville, J. Caspersen, J.-P. Labrecque-Foy, and A. Achim. 2023. Strong latitudinal gradient in temperature-growth coupling near the treeline of the Canadian subartic forest. Frontiers in Forests and Global Change 6. doi: [10.3389/ffgc.2023.1181653](https://doi.org/10.3389/ffgc.2023.1181653)
+* Fortin, M., H. Power, R. Van Couwenberghe, and B.N.I. Eskelson. 2023. The effect of climate on the occurrence and abundance of tree recruitment in the province of Quebec, Canada. Forestry. doi: [10.1093/forestry/cpad029](https://doi.org/10.1093/forestry/cpad029)
+
 # News
 
 **We recommend that you bookmark this page so that you get the latest information on the Web API**. Among others, we will let you know if the API is scheduled for maintenance or if the API is offline for some reason.
