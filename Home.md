@@ -2,7 +2,7 @@
 
 by Mathieu Fortin, Jean-François Lavoie and Rémi Saint-Amant, Canadian Forest Service
 
-## 2023-07-10 BIOSIM WEB API IS BACK ONLINE 15:05 EDT
+## 2023-07-10 BIOSIM WEB API IS BACK ONLINE AFTER MAINTENANCE 15:05 EDT
 
 
 ## Introduction
