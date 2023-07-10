@@ -2,6 +2,9 @@
 
 by Mathieu Fortin, Jean-François Lavoie and Rémi Saint-Amant, Canadian Forest Service
 
+## 2023-07-10 SERVER UNDER MAINTENANCE UNTIL 17:00 EDT
+
+
 ## Introduction
 
 [BioSIM](https://cfs.nrcan.gc.ca/projects/133) is a weather generator initially designed to support the planning of pest management activities. It has been in continuous development since the mid 1990. It was initially implemented as a stand alone application. In 2020, it was deployed as a Web API. This wiki provides the information on three different clients that can connect to the BioSIM Web API:
