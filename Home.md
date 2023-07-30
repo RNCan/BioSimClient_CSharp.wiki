@@ -4,14 +4,11 @@ by Mathieu Fortin, Jean-François Lavoie and Rémi Saint-Amant, Canadian Forest 
 
 ## NEWS
 
-#### 2023-07-29
-BioSIM Web API was back online at 3:00PM EDT. 
+2023-07-29 BioSIM Web API was back online at 3:00PM EDT. 
 
-#### 2023-07-28 
-BioSIM Web API was inadvertently shutdown at 3:30PM EDT because of technical issues. 
+2023-07-28 BioSIM Web API was inadvertently shutdown at 3:30PM EDT because of technical issues. 
 
-#### 2023-07-20 
-BIOSIM Web API will be offline today between 2PM and 5PM EDT.
+2023-07-20 BioSIM Web API will be offline today between 2PM and 5PM EDT.
 
 
 ## Introduction
