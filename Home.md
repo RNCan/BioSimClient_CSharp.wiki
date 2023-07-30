@@ -4,11 +4,14 @@ by Mathieu Fortin, Jean-François Lavoie and Rémi Saint-Amant, Canadian Forest 
 
 ## NEWS
 
+**We recommend that you bookmark this page so that you get the latest information on the Web API**. Among others, we will let you know if the API is scheduled for maintenance or if the API is offline for some reason.
+
+
 **2023-07-29** BioSIM Web API was back online at 3:00PM EDT. 
 
-2023-07-28 BioSIM Web API was inadvertently shutdown at 3:30PM EDT because of technical issues. 
+**2023-07-28** BioSIM Web API was inadvertently shutdown at 3:30PM EDT because of technical issues. 
 
-2023-07-20 BioSIM Web API will be offline today between 2PM and 5PM EDT.
+**2023-07-20** BioSIM Web API will be offline today between 2PM and 5PM EDT.
 
 
 ## Introduction
@@ -35,9 +38,6 @@ Please use this reference, if you use the Web API in your projects.
 * Chagnon, C., G. Moreau, L. D'Orangeville, J. Caspersen, J.-P. Labrecque-Foy, and A. Achim. 2023. Strong latitudinal gradient in temperature-growth coupling near the treeline of the Canadian subartic forest. Frontiers in Forests and Global Change 6. doi: [10.3389/ffgc.2023.1181653](https://doi.org/10.3389/ffgc.2023.1181653)
 * Fortin, M., H. Power, R. Van Couwenberghe, and B.N.I. Eskelson. 2023. The effect of climate on the occurrence and abundance of tree recruitment in the province of Quebec, Canada. Forestry. doi: [10.1093/forestry/cpad029](https://doi.org/10.1093/forestry/cpad029)
 
-# News
-
-**We recommend that you bookmark this page so that you get the latest information on the Web API**. Among others, we will let you know if the API is scheduled for maintenance or if the API is offline for some reason.
 
 | Date |          |
 |--------| ---------|
