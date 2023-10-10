@@ -6,6 +6,8 @@ by Mathieu Fortin, Jean-François Lavoie and Rémi Saint-Amant, Canadian Forest 
 
 **We recommend that you bookmark this page so that you get the latest information on the Web API**. Among others, we will let you know if the API is scheduled for maintenance or if the API is offline for some reason.
 
+**2023-10-11** BioSIM Web API is scheduled for maintenance from 9AM to 11AM EDT.
+
 **2023-09-29** BioSIM Web API is scheduled for maintenance from 9AM to 3PM EDT.
 
 **2023-07-29** BioSIM Web API was back online at 3:00PM EDT. 
