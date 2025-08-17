@@ -8,7 +8,7 @@ by Mathieu Fortin, Jean-François Lavoie and Rémi Saint-Amant, Canadian Forest 
 
 | Date | Event |
 |--------| ---------|
-|**2025-08-17** | BioSIM Web API is scheduled for maintenance between 3PM and 6PM Eastern Daily Time (UTC-04:00). |
+|**2025-08-17** | BioSIM Web API was scheduled for maintenance between 3PM and 6PM Eastern Daily Time (UTC-04:00). BioSIM Web API was back online at 5:01PM.|
 
 
 
