@@ -8,6 +8,7 @@ by Mathieu Fortin, Jean-François Lavoie and Rémi Saint-Amant, Canadian Forest 
 
 | Date | Event |
 |--------| ---------|
+|**2026-11-29** | BioSIM Web API was scheduled for maintenance between 6PM and 9PM Eastern Standard Time (UTC-05:00). BioSIM Web API was back online at 7PM.
 |**2026-09-30** | BioSIM Web API was scheduled for maintenance between 3PM and 9PM Eastern Daily Time (UTC-04:00). BioSIM Web API was back online at 5:28PM.
 |2025-08-17| BioSIM Web API was scheduled for maintenance between 3PM and 6PM Eastern Daily Time (UTC-04:00). BioSIM Web API was back online at 5:01PM.|
 
@@ -41,5 +42,6 @@ Please use this reference, if you use the Web API in your projects.
 
 | Date |          |
 |--------| ---------|
+|2026-11-29 | BioSIM Web API now implements a dynamic client version check. If your client is outdated, the API returns a 400 code with a message asking you to update your client. |
 |2023-06-15 | R client version up to 1.0.3 does not properly handle the message from the server. It is displayed after each call to a function in R. This bug has been fixed in version 1.0.4. You can just update your R client following the instruction at [https://github.com/RNCan/BioSimClient_R/wiki#how-to-install-the-biosim-package-in-r](https://github.com/RNCan/BioSimClient_R/wiki#how-to-install-the-biosim-package-in-r)|
 |2023-06-11 | Version 1.0.7 of the Web API has been deployed. <ul><li>Observed normals for the 1991-2020 period are now available.</li><li>Time stamp of latest daily observations is available at [http://repicea.dynu.net/biosim/BioSimStatus](http://repicea.dynu.net/biosim/BioSimStatus).</li></ul>|
